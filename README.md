@@ -1,2 +1,2 @@
 # ai-agent-workflows
-LangGraph-based AI workflow system demonstrating multi-step agent orchestration, tool calling, structured outputs, state management, validation, and retry/fallback patterns.
+A practical AI orchestration project focused on stateful workflows, agent coordination, tool usage, and production-style AI automation.
